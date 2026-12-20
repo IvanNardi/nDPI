@@ -826,6 +826,7 @@ typedef enum {
   NDPI_LRUCACHE_MSTEAMS,	/* NDPI_PROTOCOL_MSTEAMS */
   NDPI_LRUCACHE_FPC_DNS,	/* FPC DNS cache */
   NDPI_LRUCACHE_SIGNAL,		/* NDPI_PROTOCOL_SIGNAL (on top of STUN) */
+  NDPI_LRUCACHE_FTP,		/* FTP_DATA flows announced on FTP_CONTROL ones; used only by the enterprise version */
   NDPI_LRUCACHE_MAX		/* Last one! */
 } lru_cache_type;
 
